@@ -61,7 +61,7 @@ export function structuredData(page) {
       homeLocation: { '@type': 'City', name: 'Gaborone', containedInPlace: { '@type': 'Country', name: 'Botswana' } },
       knowsAbout: ['Software development', 'Machine learning', 'Graph neural networks', 'Web development', 'CAD modeling'],
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Botswana International University of Science and Technology' },
-      sameAs: ['https://github.com/mehdiacho', 'https://linkedin.com/in/mehdiacho'] },
+      sameAs: ['https://github.com/mehdiacho', 'https://www.linkedin.com/in/mehdi-acho/'] },
     { '@type': 'ProfessionalService', '@id': service, name: 'Mehdi Acho — Modeling & Web Development',
       url: origin+'/', image, description: pages[0].description, founder: { '@id': person }, areaServed,
       address: { '@type': 'PostalAddress', addressLocality: 'Gaborone', addressCountry: 'BW' },

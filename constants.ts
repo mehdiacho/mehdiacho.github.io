@@ -13,7 +13,7 @@ export const PROFILE = {
   mission: "I do research. I build software. For money. For fun. For the future.",
   email: "mehdiacho@gmail.com",
   socials: {
-    linkedin: "https://linkedin.com/in/mehdiacho",
+    linkedin: "https://www.linkedin.com/in/mehdi-acho/",
     github: "https://github.com/mehdiacho"
   },
   birthDate: new Date("2002-03-18T00:00:00")
