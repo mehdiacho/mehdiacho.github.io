@@ -31,5 +31,11 @@
     "repo": "mehdiacho/recur",
     "build": "npm run build",
     "updated": "2026-11-13"
+  },
+  "homedata": {
+    "kind": "static",
+    "repo": "mehdiacho/homedata",
+    "build": "npm run web:build (output apps/web/dist)",
+    "updated": "2026-12-06"
   }
 }
