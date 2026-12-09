@@ -1,7 +1,7 @@
 # portfolio-3d
 
 Stills and models for the **3D & CAD Modeling** section on the site. Everything
-in this folder is published as-is at `https://mehdiacho.tech/portfolio-3d/<file>`,
+in this folder is published as-is at `https://mehdiacho.dev/portfolio-3d/<file>`,
 so only put things here that are meant to be public.
 
 ## Adding a piece of work

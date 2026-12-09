@@ -8,13 +8,13 @@
   "nightly": {
     "kind": "proxy",
     "repo": "mehdiacho/Nightly",
-    "origin": "https://nightly-origin.mehdiacho.tech",
+    "origin": "https://nightly-origin.mehdiacho.dev",
     "status": "not live yet: needs its server and tunnel"
   },
   "toll-sim": {
     "kind": "static+proxy",
     "repo": "mehdiacho/toll-sim",
-    "origin": "https://toll-sim-origin.mehdiacho.tech",
+    "origin": "https://toll-sim-origin.mehdiacho.dev",
     "proxied": "/projects/toll-sim/live*",
     "status": "live: static viewer on Pages, live server on the NAS (port 8796) via the projects proxy",
     "updated": "2026-10-20",

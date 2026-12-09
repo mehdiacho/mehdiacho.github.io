@@ -1,6 +1,6 @@
-# Projects hosted at mehdiacho.tech/projects/
+# Projects hosted at mehdiacho.dev/projects/
 
-Each project lives at `https://mehdiacho.tech/projects/<name>/`. `<name>` is short, lowercase, with hyphens (`fdr`, `nightly`). [hosted.json](hosted.json) lists what's here and where each one comes from.
+Each project lives at `https://mehdiacho.dev/projects/<name>/`. `<name>` is short, lowercase, with hyphens (`fdr`, `nightly`). [hosted.json](hosted.json) lists what's here and where each one comes from.
 
 The site is static (GitHub Pages behind Cloudflare, deployed by `.github/workflows/Initialize Build.yml` on every push to `main`), so how a project gets here depends on what it needs.
 
@@ -24,8 +24,8 @@ For example Nightly (Next.js with SQLite and uploaded photos).
 
 1. Build the app so it serves everything under `/projects/<name>` itself (Next.js: `basePath`). Its cookies should be scoped to that path.
 2. Run it somewhere that stays up, normally a container on the NAS with a persistent volume for its data.
-3. Publish it through a Cloudflare Tunnel at `<name>-origin.mehdiacho.tech` (Zero Trust, Networks, Tunnels, Public hostname, pointing at the container's port).
-4. Here, add the app to `ORIGINS` in [projects-proxy/src/index.js](../projects-proxy/src/index.js) and a route `mehdiacho.tech/projects/<name>*` in [projects-proxy/wrangler.jsonc](../projects-proxy/wrangler.jsonc), then deploy the Worker from that folder with `npx wrangler deploy` (it needs `wrangler login` on a machine signed in to Cloudflare). Add the app to `hosted.json` with `"kind": "proxy"`.
+3. Publish it through a Cloudflare Tunnel at `<name>-origin.mehdiacho.dev` (Zero Trust, Networks, Tunnels, Public hostname, pointing at the container's port).
+4. Here, add the app to `ORIGINS` in [projects-proxy/src/index.js](../projects-proxy/src/index.js) and a route `mehdiacho.dev/projects/<name>*` in [projects-proxy/wrangler.jsonc](../projects-proxy/wrangler.jsonc), then deploy the Worker from that folder with `npx wrangler deploy` (it needs `wrangler login` on a machine signed in to Cloudflare). Add the app to `hosted.json` with `"kind": "proxy"`.
 
 The Worker forwards `/projects/<name>/*` to the origin with the path unchanged. Everything else on the site is untouched.
 

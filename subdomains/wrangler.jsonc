@@ -15,8 +15,8 @@
     "run_worker_first": ["/"]
   },
   "routes": [
-    { "pattern": "3d.mehdiacho.tech", "custom_domain": true },
-    { "pattern": "cad.mehdiacho.tech", "custom_domain": true },
-    { "pattern": "web.mehdiacho.tech", "custom_domain": true }
+    { "pattern": "3d.mehdiacho.dev", "custom_domain": true },
+    { "pattern": "cad.mehdiacho.dev", "custom_domain": true },
+    { "pattern": "web.mehdiacho.dev", "custom_domain": true }
   ]
 }

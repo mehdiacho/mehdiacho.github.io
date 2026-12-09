@@ -3,7 +3,7 @@
 // Runtime types generated with workerd@1.20261006.1 2026-10-13 nodejs_compat
 interface __BaseEnv_Env {
 	SIGNAL_DB: D1Database;
-	ALLOWED_ORIGINS: "https://mehdiacho.tech,https://www.mehdiacho.tech,http://127.0.0.1:4173,http://localhost:4173";
+	ALLOWED_ORIGINS: "https://mehdiacho.dev,https://www.mehdiacho.dev,http://127.0.0.1:4173,http://localhost:4173";
 }
 declare namespace Cloudflare {
 	interface Env extends __BaseEnv_Env {}

@@ -27,7 +27,7 @@
   </p>
 
   <h3>
-    <a href="https://mehdiacho.tech">🟢 INITIATE SYSTEM (LIVE DEMO)</a>
+    <a href="https://mehdiacho.dev">🟢 INITIATE SYSTEM (LIVE DEMO)</a>
   </h3>
 </div>
 
@@ -123,7 +123,7 @@ The site currently ships to **GitHub Pages** (`Initialize Build.yml`). A
    service account as **GitHub Actions secrets**).
 3. Put your project id in `.firebaserc`.
 4. Run the **"Deploy to Firebase Hosting"** workflow (or `firebase deploy`).
-5. Point the `mehdiacho.tech` DNS at Firebase and **disable the Pages
+5. Point the `mehdiacho.dev` DNS at Firebase and **disable the Pages
    workflow** so the two don't fight over deploys.
 
 ## 📜 06_LICENSE

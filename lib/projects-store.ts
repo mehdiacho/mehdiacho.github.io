@@ -3,7 +3,7 @@
  *
  * The site is a static SPA on GitHub Pages, but the project cards are not
  * static: they're read from the `projects` collection in Firestore (project
- * `mehdi-00`) at load, so adding a project from admin.mehdiacho.tech publishes
+ * `mehdi-00`) at load, so adding a project from admin.mehdiacho.dev publishes
  * it here without a rebuild or a deploy.
  *
  * The bundled `PROJECTS` array in constants.ts is the fallback, and it matters:
