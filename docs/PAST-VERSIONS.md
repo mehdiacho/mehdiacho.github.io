@@ -8,7 +8,7 @@ repository instead of being updated in place: the old repository *is* the record
 
 - **Never delete an old version.** Archive its repository (read-only) and keep it public.
 - **Keep it viewable.** Static versions are served by GitHub Pages from their own repository,
-  which shows up under this domain as `mehdiacho.com/<repo>/`. Archived repositories keep serving.
+  which shows up under this domain as `mehdiacho.dev/<repo>/`. Archived repositories keep serving.
 - **Link it from the current site.** `PAST_VERSIONS` in `constants.ts` feeds the "Past versions"
   row in the footer. When the site moves to a new repository, add the old one there and here.
 - Apps with tagged releases (TachiMana, Brim) already keep their history in GitHub releases.
@@ -18,12 +18,12 @@ repository instead of being updated in place: the old repository *is* the record
 
 | Built | Version | Live | Repository |
 |---|---|---|---|
-| Feb 2023 | First personal site (plain HTML/CSS/JS) | [mehdiacho.com/Personal.Website/](https://mehdiacho.com/Personal.Website/) | [Personal.Website](https://github.com/mehdiacho/Personal.Website) |
-| May 2023 – Aug 2024 | Portfolio v1 | [mehdiacho.com/old-portfolio/](https://mehdiacho.com/old-portfolio/) | [old-portfolio](https://github.com/mehdiacho/old-portfolio) |
-| Jun 2023 | Responsive layout test of v1 (with Nightly mockups) | [mehdiacho.com/PortfolioResponsiveTest/](https://mehdiacho.com/PortfolioResponsiveTest/) | [PortfolioResponsiveTest](https://github.com/mehdiacho/PortfolioResponsiveTest) |
-| Jun 2023 | Bootstrap beta | [mehdiacho.com/PortfolioBeta/](https://mehdiacho.com/PortfolioBeta/) | [PortfolioBeta](https://github.com/mehdiacho/PortfolioBeta) |
-| Sep 2024 – Jul 2025 | Portfolio v2 (Vite) | [mehdiacho.com/mehdiacho.github.io---old/](https://mehdiacho.com/mehdiacho.github.io---old/) | [mehdiacho.github.io---old](https://github.com/mehdiacho/mehdiacho.github.io---old) |
-| Jul 2025 – now | This site | [mehdiacho.com](https://mehdiacho.com) | [mehdiacho.github.io](https://github.com/mehdiacho/mehdiacho.github.io) |
+| Feb 2023 | First personal site (plain HTML/CSS/JS) | [mehdiacho.dev/Personal.Website/](https://mehdiacho.dev/Personal.Website/) | [Personal.Website](https://github.com/mehdiacho/Personal.Website) |
+| May 2023 – Aug 2024 | Portfolio v1 | [mehdiacho.dev/old-portfolio/](https://mehdiacho.dev/old-portfolio/) | [old-portfolio](https://github.com/mehdiacho/old-portfolio) |
+| Jun 2023 | Responsive layout test of v1 (with Nightly mockups) | [mehdiacho.dev/PortfolioResponsiveTest/](https://mehdiacho.dev/PortfolioResponsiveTest/) | [PortfolioResponsiveTest](https://github.com/mehdiacho/PortfolioResponsiveTest) |
+| Jun 2023 | Bootstrap beta | [mehdiacho.dev/PortfolioBeta/](https://mehdiacho.dev/PortfolioBeta/) | [PortfolioBeta](https://github.com/mehdiacho/PortfolioBeta) |
+| Sep 2024 – Jul 2025 | Portfolio v2 (Vite) | [mehdiacho.dev/mehdiacho.github.io---old/](https://mehdiacho.dev/mehdiacho.github.io---old/) | [mehdiacho.github.io---old](https://github.com/mehdiacho/mehdiacho.github.io---old) |
+| Jul 2025 – now | This site | [mehdiacho.dev](https://mehdiacho.dev) | [mehdiacho.github.io](https://github.com/mehdiacho/mehdiacho.github.io) |
 
 PortfolioBeta and PortfolioResponsiveTest were pushed to GitHub in June 2026 from local folders;
 their files date from June 2023, which is the date used here.

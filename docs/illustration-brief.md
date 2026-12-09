@@ -1,4 +1,4 @@
-# Illustration brief — mehdiacho.com
+# Illustration brief — mehdiacho.dev
 
 What to hand to an image model, one entry per drawing. The SVGs currently in
 `components/Drawings.tsx` are placeholders I drew by hand; they are correct in

@@ -36,7 +36,7 @@ export async function downloadCertificate(entry: { week: string; alias: string; 
   ctx.restore();
   ctx.fillStyle = '#141619'; ctx.fillRect(150, 1030, 520, 3);
   ctx.font = `400 28px ${display}`; ctx.fillText('Mehdi Acho, keeper of the scoreboard', 150, 1075);
-  ctx.font = `500 22px ${mono}`; ctx.fillStyle = '#585e68'; ctx.fillText('Listed in the hall of fame at mehdiacho.com/#play', 150, 1115);
+  ctx.font = `500 22px ${mono}`; ctx.fillStyle = '#585e68'; ctx.fillText('Listed in the hall of fame at mehdiacho.dev/#play', 150, 1115);
   const blob = await new Promise<Blob | null>(resolve => canvas.toBlob(resolve, 'image/png'));
   if (!blob) throw new Error('The certificate could not be drawn.');
   const link = document.createElement('a');

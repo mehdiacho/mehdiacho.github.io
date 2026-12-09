@@ -1,4 +1,4 @@
-# DESIGN.md — mehdiacho.com
+# DESIGN.md — mehdiacho.dev
 
 Read this before building or changing anything visible on the site, by hand or
 with an AI tool. It describes the system that already exists in `index.css`;

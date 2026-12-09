@@ -1,16 +1,16 @@
 /**
- * Reverse proxy for server-backed apps under mehdiacho.com/projects/<name>/.
+ * Reverse proxy for server-backed apps under mehdiacho.dev/projects/<name>/.
  *
  * The apex is a static GitHub Pages site behind Cloudflare, so an app that
  * needs a running server (Nightly: Next.js with SQLite and uploads) can't live
  * in public/projects/. Instead it runs on its own host, normally a container
- * on the NAS published through a Cloudflare Tunnel at <name>-origin.mehdiacho.com,
+ * on the NAS published through a Cloudflare Tunnel at <name>-origin.mehdiacho.dev,
  * and this Worker forwards its path there unchanged, prefix included. The app
  * must be built to serve under /projects/<name> itself.
  */
 const ORIGINS = {
-  nightly: 'https://nightly-origin.mehdiacho.com',
-  'toll-sim': 'https://toll-sim-origin.mehdiacho.com',
+  nightly: 'https://nightly-origin.mehdiacho.dev',
+  'toll-sim': 'https://toll-sim-origin.mehdiacho.dev',
 };
 
 export default {

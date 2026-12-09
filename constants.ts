@@ -46,7 +46,7 @@ export const PROCESS: { step: string; title: string; detail: string }[] = [
  * Fallback project list.
  *
  * At runtime the site prefers the `projects` collection in Firestore (managed
- * from admin.mehdiacho.com) and only falls back to this array when Firestore
+ * from admin.mehdiacho.dev) and only falls back to this array when Firestore
  * is unreachable or empty — so the page still renders offline, on a cold cache,
  * or if the database is wiped. Keep it a truthful mirror of what's published.
  *
@@ -88,7 +88,7 @@ export const PROJECTS: Project[] = [
     image: "/covers/dither.svg",
     status: "live",
     github: "https://github.com/mehdiacho/dither",
-    link: "https://dither.mehdiacho.com"
+    link: "https://dither.mehdiacho.dev"
   },
   {
     id: "P04",
@@ -119,7 +119,7 @@ export const PROJECTS: Project[] = [
     image: "/covers/fpx-now.svg",
     status: "live",
     github: "https://github.com/mehdiacho/fpx-now",
-    link: "https://fpx.mehdiacho.com"
+    link: "https://fpx.mehdiacho.dev"
   },
   {
     id: "P07",
@@ -179,7 +179,7 @@ export const PROJECTS: Project[] = [
     stack: ["React", "WebCrypto", "Vite"],
     image: "/covers/blackwall.svg",
     status: "live",
-    action: { text: "LAUNCH", href: "https://prints.mehdiacho.com" },
+    action: { text: "LAUNCH", href: "https://prints.mehdiacho.dev" },
     private: true
   },
   {
@@ -371,13 +371,13 @@ export const ABOUT: string[] = [
 
 /**
  * Earlier versions of this site, oldest first. Each one lives in its own repository and is
- * served by GitHub Pages under mehdiacho.com/<repo>/. Never delete one: add a row here when the
+ * served by GitHub Pages under mehdiacho.dev/<repo>/. Never delete one: add a row here when the
  * site moves to a new repository. The full list and the rule are in docs/PAST-VERSIONS.md.
  */
 export const PAST_VERSIONS: PastVersion[] = [
-  { year: '2023', label: 'First site', href: 'https://mehdiacho.com/Personal.Website/', repo: 'https://github.com/mehdiacho/Personal.Website' },
-  { year: '2023', label: 'Portfolio v1', href: 'https://mehdiacho.com/old-portfolio/', repo: 'https://github.com/mehdiacho/old-portfolio' },
-  { year: '2023', label: 'Responsive test', href: 'https://mehdiacho.com/PortfolioResponsiveTest/', repo: 'https://github.com/mehdiacho/PortfolioResponsiveTest' },
-  { year: '2023', label: 'Bootstrap beta', href: 'https://mehdiacho.com/PortfolioBeta/', repo: 'https://github.com/mehdiacho/PortfolioBeta' },
-  { year: '2024', label: 'Portfolio v2', href: 'https://mehdiacho.com/mehdiacho.github.io---old/', repo: 'https://github.com/mehdiacho/mehdiacho.github.io---old' },
+  { year: '2023', label: 'First site', href: 'https://mehdiacho.dev/Personal.Website/', repo: 'https://github.com/mehdiacho/Personal.Website' },
+  { year: '2023', label: 'Portfolio v1', href: 'https://mehdiacho.dev/old-portfolio/', repo: 'https://github.com/mehdiacho/old-portfolio' },
+  { year: '2023', label: 'Responsive test', href: 'https://mehdiacho.dev/PortfolioResponsiveTest/', repo: 'https://github.com/mehdiacho/PortfolioResponsiveTest' },
+  { year: '2023', label: 'Bootstrap beta', href: 'https://mehdiacho.dev/PortfolioBeta/', repo: 'https://github.com/mehdiacho/PortfolioBeta' },
+  { year: '2024', label: 'Portfolio v2', href: 'https://mehdiacho.dev/mehdiacho.github.io---old/', repo: 'https://github.com/mehdiacho/mehdiacho.github.io---old' },
 ];
