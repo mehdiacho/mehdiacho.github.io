@@ -1,4 +1,4 @@
-// Publishes a static web app's build at mehdiacho.tech/projects/<name>/.
+// Publishes a static web app's build at mehdiacho.com/projects/<name>/.
 //
 //   node scripts/add-project.mjs <name> <build-dir> --repo owner/repo --build "npm run build:demo"
 //
@@ -34,4 +34,4 @@ hosted[name] = {
   updated: new Date().toISOString().slice(0, 10),
 };
 await writeFile(file, JSON.stringify(hosted, null, 2) + '\n');
-console.log(`Copied ${from} to ${to}. Commit both and merge to main; it goes live at https://mehdiacho.tech/projects/${name}/`);
+console.log(`Copied ${from} to ${to}. Commit both and merge to main; it goes live at https://mehdiacho.com/projects/${name}/`);

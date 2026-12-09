@@ -19,7 +19,7 @@ import {
 } from './model';
 
 const COLLECTION = 'projects';
-const SITE = 'https://mehdiacho.tech';
+const SITE = 'https://mehdiacho.com';
 
 const STATUS: { value: ProjectStatus; label: string; cls: string }[] = [
   { value: 'live', label: 'LIVE', cls: 'border-green-800 text-green-400' },
@@ -275,7 +275,7 @@ export default function App() {
         <div className="max-w-sm border border-zinc-800 bg-zinc-900 p-6">
           <h1 className="font-mono text-lg text-zinc-100 mb-1">Portfolio Admin</h1>
           <p className="text-sm text-zinc-500 mb-6">
-            Sign in to add and edit the projects on mehdiacho.tech.
+            Sign in to add and edit the projects on mehdiacho.com.
           </p>
           <button
             onClick={handleSignIn}

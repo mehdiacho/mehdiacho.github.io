@@ -41,7 +41,7 @@ const SiteFooter: React.FC = () => (
         <h2 className="label text-ink-faint">Elsewhere</h2>
         <ul className="mt-3 list-none space-y-2 p-0">
           <li>
-            <a href="https://v2.mehdiacho.tech" className="text-sm text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-blue">
+            <a href="https://v2.mehdiacho.com" className="text-sm text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-blue">
               Desk Twin
             </a>
           </li>

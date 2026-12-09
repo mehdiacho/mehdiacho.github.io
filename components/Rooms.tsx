@@ -50,5 +50,5 @@ export const ROOMS: Room[] = [
   { key: 'models', title: 'Models', href: '/models/', line: 'A hobby with calipers.' },
   { key: 'quests', title: 'Side quests', href: '/#hobbies', line: 'Fixing, playing, reading.' },
   { key: 'experience', title: 'Experience', href: '/#about', line: 'BIUST, Spectrum Analytics.' },
-  { key: 'desk', title: 'Desk Twin', href: 'https://v2.mehdiacho.tech/', line: 'My desk, in 3D.', external: true },
+  { key: 'desk', title: 'Desk Twin', href: 'https://v2.mehdiacho.com/', line: 'My desk, in 3D.', external: true },
 ];

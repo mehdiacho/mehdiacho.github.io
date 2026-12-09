@@ -1,7 +1,7 @@
 /**
- * Subdomain aliases for mehdiacho.tech.
+ * Subdomain aliases for mehdiacho.com.
  *
- * Mehdi wanted memorable links — 3d.mehdiacho.tech, cad., web. — without
+ * Mehdi wanted memorable links — 3d.mehdiacho.com, cad., web. — without
  * splitting the site's search authority across four hostnames. A subdomain is
  * a separate site to Google and starts from zero, so the content stays at the
  * apex and these hosts serve the same bytes with a <link rel="canonical">
@@ -13,9 +13,9 @@
  * the same assets the apex serves, so stylesheets, fonts and images resolve.
  */
 const ROOTS = {
-  '3d.mehdiacho.tech': '/3d-modeling-botswana/',
-  'cad.mehdiacho.tech': '/cad-modeling-botswana/',
-  'web.mehdiacho.tech': '/web-development-gaborone/',
+  '3d.mehdiacho.com': '/3d-modeling-botswana/',
+  'cad.mehdiacho.com': '/cad-modeling-botswana/',
+  'web.mehdiacho.com': '/web-development-gaborone/',
 };
 
 export default {

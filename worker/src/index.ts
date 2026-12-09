@@ -27,8 +27,8 @@ interface VaultRecord {
 }
 
 const ALLOWED_ORIGINS = new Set([
-  'https://mehdiacho.tech',
-  'https://www.mehdiacho.tech',
+  'https://mehdiacho.com',
+  'https://www.mehdiacho.com',
   'http://localhost:3000',
   'http://127.0.0.1:3000',
 ]);
@@ -38,7 +38,7 @@ const MAX_CT_CHARS = 360_000;
 const KV_MIN_TTL = 60; // Cloudflare KV minimum expirationTtl (seconds).
 
 function corsHeaders(origin: string | null): Record<string, string> {
-  const allow = origin && ALLOWED_ORIGINS.has(origin) ? origin : 'https://mehdiacho.tech';
+  const allow = origin && ALLOWED_ORIGINS.has(origin) ? origin : 'https://mehdiacho.com';
   return {
     'Access-Control-Allow-Origin': allow,
     'Access-Control-Allow-Methods': 'POST, OPTIONS',

@@ -1,4 +1,4 @@
-export const origin = 'https://mehdiacho.tech';
+export const origin = 'https://mehdiacho.com';
 export const image = `${origin}/portfolio-3d/charger-brace-v1.png`;
 export const areaServed = [{ '@type': 'City', name: 'Gaborone' }, { '@type': 'Country', name: 'Botswana' }];
 
