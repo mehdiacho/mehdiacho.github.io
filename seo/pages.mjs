@@ -12,8 +12,8 @@ export const areaServed = [{ '@type': 'City', name: 'Gaborone' }, { '@type': 'Co
  */
 export const pages = [
   {
-    path: '/', title: 'Mehdi Acho — Software, Research & Side Quests',
-    description: "I'm Mehdi Acho, based in Gaborone, Botswana. I build software, research graph networks for EEG, and keep a few side quests going, including CAD modeling.",
+    path: '/', title: 'Mehdi Acho — Software Engineer & ML Researcher',
+    description: "Software engineer and MSc Computer Science researcher in Gaborone, Botswana building full-stack systems, developer tools, and graph neural networks for EEG.",
     heading: 'Hi, I’m Mehdi.',
   },
   {

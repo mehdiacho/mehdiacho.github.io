@@ -19,6 +19,7 @@ interface VaultProps {
   initialTab?: Tab;
   initialToken?: string;
   onClose: () => void;
+  onReady?: () => void;
 }
 
 const TTL_OPTIONS = [
@@ -103,8 +104,12 @@ function downloadBlob(name: string, blob: Blob) {
 
 // ===========================================================================
 
-const Vault: React.FC<VaultProps> = ({ open, initialTab = 'send', initialToken, onClose }) => {
+const Vault: React.FC<VaultProps> = ({ open, initialTab = 'send', initialToken, onClose, onReady }) => {
   const [tab, setTab] = useState<Tab>(initialTab);
+
+  useEffect(() => {
+    if (open) onReady?.();
+  }, [open, onReady]);
 
   // ---- SEND state ----
   const [files, setFiles] = useState<VaultFile[]>([]);
@@ -254,6 +259,9 @@ const Vault: React.FC<VaultProps> = ({ open, initialTab = 'send', initialToken, 
   return (
     <AnimatePresence>
       <motion.div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Secure Vault"
         className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/80 backdrop-blur-sm p-4 sm:p-8"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

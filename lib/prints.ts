@@ -64,6 +64,10 @@ export const PRINTS_SNAPSHOT: PrintsManifest = snapshot;
 const built = new Set(PRINTS_SNAPSHOT.prints.map(p => p.slug));
 const pageSlug = (id: string) => CAD_STORIES.find(s => s.print === id)?.slug ?? id;
 
+const FALLBACK_POSTERS: Record<string, string> = {
+  'ice-tray-rack': '/portfolio-3d/renders/ice-tray-rack.png',
+};
+
 export function cadEntries(manifest: PrintsManifest = PRINTS_SNAPSHOT): CadEntry[] {
   const asset = (path: string | null) => path ? new URL(path, manifest.base).href : undefined;
   return [...manifest.prints].sort((a, b) => a.order - b.order).map(print => {
@@ -75,7 +79,7 @@ export function cadEntries(manifest: PrintsManifest = PRINTS_SNAPSHOT): CadEntry
       status: print.status,
       description: print.description,
       model: asset(print.model),
-      poster: asset(print.thumbnail),
+      poster: asset(print.thumbnail) ?? FALLBACK_POSTERS[print.slug],
       alt: story?.alt ?? `The ${print.title.toLowerCase()} as modelled`,
       blueprint: story?.blueprint,
       source: `https://github.com/${manifest.repo}/tree/main/prints/${print.slug}`,

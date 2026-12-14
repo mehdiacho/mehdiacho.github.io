@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Skills from './Skills';
 import Timeline from './Timeline';
 
@@ -6,26 +6,64 @@ const facts = [
   ['Based in', 'Gaborone, Botswana'],
   ['Studying', 'MSc Computer Science, BIUST'],
   ['Researching', 'Graph networks on EEG'],
-  ['Open to', 'Software and machine learning work, and people who want to build one of the ideas here'],
+  ['Open to', 'Software and machine learning roles & collaborations'],
 ];
 
 export default function Background() {
-  return <>
-    <div className="background-story">
-      <div className="background-side">
-        <p className="label text-accent">The person behind the tabs</p>
-        <h3>Ideas are usually how it starts.</h3>
-        <dl className="background-facts">{facts.map(([term, detail]) => <div key={term}><dt>{term}</dt><dd>{detail}</dd></div>)}</dl>
+  const [toolsOpen, setToolsOpen] = useState(false);
+
+  return (
+    <>
+      <div className="background-story">
+        <div className="background-side">
+          <p className="label text-accent">The person behind the tabs</p>
+          <h3>It usually starts with an idea.</h3>
+          <dl className="background-facts">
+            {facts.map(([term, detail]) => (
+              <div key={term}>
+                <dt>{term}</dt>
+                <dd>{detail}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        <div className="background-body">
+          <p>
+            I build full-stack tools and study how graph neural networks decode brain signals.
+            Reading research papers showed me how many open questions sit between theory and
+            working software—and building is how I test them.
+          </p>
+          <p>
+            Ideas can grow into something big, a useful small tool, or nothing at all; the only
+            way to find out is to start them and ship. Off the clock, I’m usually modeling
+            replacement parts in CAD, playing Cyberpunk 2077, or reading manhwa.
+          </p>
+        </div>
       </div>
-      <div className="background-body">
-        <p>I studied computer science at BIUST and stayed on for an MSc. In between, I ran the university’s Innovation Club for a year and had my first proper job, an internship at Spectrum Analytics, doing AI integration work with teams that hadn’t built with it before.</p>
-        <p>I love building software, and I really love research. I had to read a bunch of papers, and reading them you realise there’s a whole lot people are looking into, a lot they aren’t, and a lot that you can look into. It forces you to think: this is something that hasn’t been looked at.</p>
-        <p>Ideas can grow into something, they can grow into nothing, they can grow into a small thing. The only way to find out is to start stuff and grow them.</p>
-        <p><a className="background-link" href="#hobbies">What I do off the clock ↓</a></p>
+
+      <h3 className="label text-accent mb-5">How I got here</h3>
+      <Timeline />
+
+      <div className="background-toolkit" data-open={toolsOpen}>
+        <button
+          type="button"
+          className="background-toolkit-trigger"
+          aria-expanded={toolsOpen}
+          aria-controls="toolkit-panel"
+          onClick={() => setToolsOpen((open) => !open)}
+        >
+          <span>Tools I reach for</span>
+          <span className="toolkit-toggle-icon" aria-hidden="true">
+            {toolsOpen ? '−' : '＋'}
+          </span>
+        </button>
+        <div id="toolkit-panel" className="background-toolkit-panel" aria-hidden={!toolsOpen}>
+          <div className="background-toolkit-inner">
+            <Skills />
+          </div>
+        </div>
       </div>
-    </div>
-    <h3 className="label text-accent mb-5">How I got here</h3>
-    <Timeline />
-    <details className="background-toolkit"><summary>Tools I reach for <span aria-hidden="true">＋</span></summary><Skills /></details>
-  </>;
+    </>
+  );
 }

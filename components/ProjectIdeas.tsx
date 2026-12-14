@@ -13,5 +13,71 @@ const ideas = [
 export default function ProjectIdeas() {
   const [selected, setSelected] = useState(0);
   const idea = ideas[selected];
-  return <div className="idea-lab"><div className="idea-lab-heading"><p className="label">Sketchbook / Proposed experiments</p><h3>What I could build next.</h3><p>Ideas to explore, not completed projects. Each starts with something you can try and a question worth measuring.</p></div><div className="idea-browser"><div className="idea-choices" role="tablist" aria-label="Proposed project ideas">{ideas.map((item,i)=><button key={item.name} id={`idea-tab-${i}`} role="tab" aria-selected={selected===i} aria-controls={`idea-panel-${i}`} tabIndex={selected===i ? 0 : -1} onClick={()=>setSelected(i)} onKeyDown={event=>{let next=i;if(event.key==='ArrowDown'||event.key==='ArrowRight')next=(i+1)%ideas.length;else if(event.key==='ArrowUp'||event.key==='ArrowLeft')next=(i+ideas.length-1)%ideas.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=ideas.length-1;else return;event.preventDefault();setSelected(next);document.getElementById(`idea-tab-${next}`)?.focus();}}><span>0{i+1}</span><span>{item.name}<small>{item.field}</small></span><span aria-hidden="true">↗</span></button>)}</div><article id={`idea-panel-${selected}`} role="tabpanel" aria-labelledby={`idea-tab-${selected}`} tabIndex={0}><p className="label">Idea / not built</p><h4>{idea.premise}</h4><p>{idea.demo}</p><dl><dt>The research question</dt><dd>{idea.question}</dd><dt>What would count as evidence</dt><dd>{idea.measure}</dd></dl></article></div></div>;
+
+  return (
+    <div className="idea-lab">
+      <div className="idea-lab-heading">
+        <p className="label">Sketchbook / Proposed experiments</p>
+        <h3>What I could build next.</h3>
+        <p>
+          Ideas to explore, not completed projects. Each starts with something you can try
+          and a question worth measuring.
+        </p>
+      </div>
+
+      <div className="idea-browser">
+        <div className="idea-choices" role="tablist" aria-label="Proposed project ideas">
+          {ideas.map((item, i) => (
+            <button
+              key={item.name}
+              type="button"
+              id={`idea-tab-${i}`}
+              role="tab"
+              aria-selected={selected === i}
+              aria-controls={`idea-panel-${i}`}
+              tabIndex={selected === i ? 0 : -1}
+              onClick={() => setSelected(i)}
+              onKeyDown={(event) => {
+                let next = i;
+                if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (i + 1) % ideas.length;
+                else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (i + ideas.length - 1) % ideas.length;
+                else if (event.key === 'Home') next = 0;
+                else if (event.key === 'End') next = ideas.length - 1;
+                else return;
+                event.preventDefault();
+                setSelected(next);
+                document.getElementById(`idea-tab-${next}`)?.focus();
+              }}
+            >
+              <span>0{i + 1}</span>
+              <span>
+                {item.name}
+                <small>{item.field}</small>
+              </span>
+              <span className="idea-tab-arrow" aria-hidden="true">→</span>
+            </button>
+          ))}
+        </div>
+
+        <div className="idea-detail-col">
+          <article
+            id={`idea-panel-${selected}`}
+            role="tabpanel"
+            aria-labelledby={`idea-tab-${selected}`}
+            tabIndex={0}
+          >
+            <p className="label text-accent">Idea 0{selected + 1} / not built</p>
+            <h4>{idea.premise}</h4>
+            <p>{idea.demo}</p>
+            <dl>
+              <dt>The research question</dt>
+              <dd>{idea.question}</dd>
+              <dt>What would count as evidence</dt>
+              <dd>{idea.measure}</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </div>
+  );
 }

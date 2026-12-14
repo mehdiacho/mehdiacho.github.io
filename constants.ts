@@ -60,6 +60,17 @@ export const PROCESS: { step: string; title: string; detail: string }[] = [
  */
 export const PROJECTS: Project[] = [
   {
+    id: "P21",
+    title: "A1 Toll Simulator",
+    pitch: "Botswana’s A1 is a candidate toll road, so I built the software one would need and ran it on a simulated motorway. Traffic flows through three toll plazas modelled on the N4 and N1 near Pretoria: drivers queue and pay by e-tag, cash or card, a plate reader I trained on synthetic plates catches boom runners, and unpaid trips escalate from notices to a hotlist. Watch it live in 3D, or take a sandbox driver’s seat in the app.",
+    category: "ai",
+    stack: ["TypeScript", "SUMO", "PyTorch", "Three.js"],
+    image: "https://firebasestorage.googleapis.com/v0/b/mehdi-00.firebasestorage.app/o/covers%2F1792496418215-cover.png?alt=media&token=e9ed54a9-8287-4faf-97f0-4e4ffe98c73a",
+    status: "live",
+    link: "https://mehdiacho.dev/projects/toll-sim/",
+    private: true
+  },
+  {
     id: "P01",
     title: "YAP",
     pitch: "I talk faster than I type, so I built an Android app that listens. Say the idea out loud and it comes back as a note with a title, sections and action items. A desktop companion runs on the same library.",

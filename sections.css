@@ -60,11 +60,9 @@
   .model-shelf-items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* -- Every section is at least a screen --------------------------------- */
-/* Full width already; this makes each one a full screen tall too, with
-   short content sat in the middle. Longer sections simply grow. */
-.section-screen { min-height: 100svh; display: flex; flex-direction: column; }
-.section-screen > .bleed { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+/* -- Sections: let content set the height cleanly ----------------------- */
+.section-screen { display: flex; flex-direction: column; }
+.section-screen > .bleed { flex: 1; display: flex; flex-direction: column; }
 
 /* -- Side quests: floppy discs ------------------------------------------ */
 /* The flat deck: phones, reduced motion, the prerendered page, and the

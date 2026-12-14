@@ -33,6 +33,7 @@ const CATEGORIES: ProjectCategory[] = ['ai', 'tools', 'games'];
  */
 function toProject(id: string, raw: Record<string, unknown>): Project | null {
   const str = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim() : undefined);
+  const normalizeUrl = (u?: string) => u?.replace(/https?:\/\/([a-z0-9-]+\.)?mehdiacho\.tech\b/gi, (m) => m.replace(/mehdiacho\.tech/i, 'mehdiacho.dev'));
 
   const title = str(raw.title);
   const pitch = str(raw.pitch);
@@ -51,7 +52,7 @@ function toProject(id: string, raw: Record<string, unknown>): Project | null {
   const rawAction = raw.action as Record<string, unknown> | undefined;
   if (rawAction && typeof rawAction === 'object') {
     const text = str(rawAction.text);
-    const href = str(rawAction.href);
+    const href = normalizeUrl(str(rawAction.href));
     const vault = rawAction.vault === true;
     if (text && (href || vault)) action = vault ? { text, vault: true } : { text, href };
   }
@@ -70,7 +71,7 @@ function toProject(id: string, raw: Record<string, unknown>): Project | null {
     stack,
     image: str(raw.image) ?? '/covers/placeholder.svg',
     poster: str(raw.poster),
-    link: str(raw.link),
+    link: normalizeUrl(str(raw.link)),
     github: str(raw.github),
     action,
     private: raw.private === true,
